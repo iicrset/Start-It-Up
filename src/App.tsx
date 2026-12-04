@@ -112,6 +112,21 @@ function App() {
               <img src={rset_innovation} alt="RSET Innovation Logo" className="h-14 sm:h-16 object-contain" />
               <img src={rset} alt="Footer Logo" className="h-14 sm:h-16 object-contain" />
             </div>
+            {/* Contact details */}
+            <div className="flex flex-col items-center justify-center gap-6 border-t border-white/10 pt-6 sm:flex-row sm:gap-16">
+              <div className="text-center sm:text-left">
+                <p className="text-sm font-semibold text-white">Nandana P</p>
+                <a href="tel:+917510744610" className="text-sm text-[#f0c75e] hover:text-white">
+                  7510744610
+                </a>
+              </div>
+              <div className="text-center sm:text-left">
+                <p className="text-sm font-semibold text-white">Utsav Kumar Thakur</p>
+                <a href="tel:+918369721663" className="text-sm text-[#f0c75e] hover:text-white">
+                  8369721663
+                </a>
+              </div>
+            </div>
             <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
               <p className="text-sm cursor-pointer text-center">
                 © 2026 StartItUp. All rights reserved.
