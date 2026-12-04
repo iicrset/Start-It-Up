@@ -8,6 +8,7 @@ export function Sponsers() {
   // Combine all partner categories
   const allPartners = [
     ...sponsors.associate,
+    ...sponsors.investor,
     ...sponsors.community,
   ];
 
@@ -51,14 +52,18 @@ export function Sponsers() {
             },
           }}
         >
-          {allPartners.map((sponsor, index) => (
-            <motion.a
+          {allPartners.map((sponsor, index) => {
+            const Card = sponsor.link ? motion.a : motion.div;
+            const linkProps = sponsor.link
+              ? { href: sponsor.link, target: "_blank", rel: "noopener noreferrer" }
+              : {};
+
+            return (
+            <Card
               key={index}
-              href={sponsor.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`Visit ${sponsor.name} website`}
-              className="cursor-pointer"
+              {...linkProps}
+              aria-label={sponsor.link ? `Visit ${sponsor.name} website` : sponsor.alt}
+              className={sponsor.link ? "cursor-pointer" : ""}
               variants={{
                 hidden: { opacity: 0, y: 30 },
                 show: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } },
@@ -95,21 +100,24 @@ export function Sponsers() {
                 />
 
                 {/* Hover bubble */}
-                <div
-                  className="absolute opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"
-                  style={{
-                    left: `${mousePosition.x}px`,
-                    top: `${mousePosition.y}px`,
-                    transform: "translate(-50%, -50%)",
-                  }}
-                >
-                  <span className="bg-yellow-500 text-black px-3 py-1 rounded-full text-sm font-medium whitespace-nowrap">
-                    Visit Link
-                  </span>
-                </div>
+                {sponsor.link && (
+                  <div
+                    className="absolute opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"
+                    style={{
+                      left: `${mousePosition.x}px`,
+                      top: `${mousePosition.y}px`,
+                      transform: "translate(-50%, -50%)",
+                    }}
+                  >
+                    <span className="bg-yellow-500 text-black px-3 py-1 rounded-full text-sm font-medium whitespace-nowrap">
+                      Visit Link
+                    </span>
+                  </div>
+                )}
               </div>
-            </motion.a>
-          ))}
+            </Card>
+            );
+          })}
         </motion.div>
 
       </div>

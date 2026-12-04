@@ -1,4 +1,4 @@
-import { Phone } from 'lucide-react';
+import { ArrowRight, Phone } from 'lucide-react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero.tsx';
 import { About } from './components/About.tsx';
@@ -84,6 +84,30 @@ function App() {
       <Mentors />
       <Sponsers />
       <FAQ />
+
+      {/* CTA Section */}
+      <section className="relative overflow-hidden z-10 bg-[#213a61] px-4 py-20 text-white" id="apply">
+        <div
+          className="absolute inset-0 pointer-events-none opacity-60 bg-repeat"
+          style={{ backgroundImage: `url(${footerGrid})`, backgroundSize: '720px' }}
+        />
+        <div className="relative mx-auto max-w-3xl text-center">
+          <h2 className="mb-6 text-3xl font-bold md:text-4xl">
+            Ready to Start Your Journey?
+          </h2>
+          <p className="mb-8 text-lg text-gray-300">
+            Join our next cohort and transform your idea into a successful startup
+          </p>
+          <a
+            href="https://konfhub.com/start-it-up-edition-iii"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center rounded-lg bg-primary px-8 py-4 text-lg font-semibold text-white transition hover:bg-primary/90"
+          >
+            Apply Now <ArrowRight className="ml-2 h-5 w-5" />
+          </a>
+        </div>
+      </section>
 
       {/* Contact Section */}
       <section id="contact" className="relative overflow-hidden z-10 border-y border-white/10 bg-[#0b3d91] px-4 py-20 text-white">

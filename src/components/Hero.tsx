@@ -1,3 +1,4 @@
+import { ArrowRight } from "lucide-react";
 import Particles from "./Particles.jsx";
 import { motion } from "framer-motion";
 import logo from "../Assets/heading-white.png";
@@ -91,6 +92,16 @@ export function Hero() {
           transition={{ delay: 1, duration: 0.8 }}
           className="flex flex-col sm:flex-row gap-4 items-center"
         >
+          <a
+            href="https://konfhub.com/start-it-up-edition-iii"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center rounded-full bg-[#FFD95A] px-8 py-4 text-lg font-semibold text-[#0b2e63] transition-all duration-200 hover:bg-[#FFE47A] shadow-lg group"
+          >
+            Apply Now
+            <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
+          </a>
+
           <a
             href="#about"
             className="inline-flex items-center rounded-full border-2 border-white/30 bg-white/10 backdrop-blur-sm px-8 py-4 text-lg font-semibold text-white transition-all duration-200 hover:bg-white/20 hover:border-white/50 shadow-lg"
