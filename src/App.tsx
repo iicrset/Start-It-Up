@@ -1,4 +1,4 @@
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Phone } from 'lucide-react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero.tsx';
 import { About } from './components/About.tsx';
@@ -98,8 +98,44 @@ function App() {
         </div>
       </section>
 
+      {/* Contact Section */}
+      <section id="contact" className="relative overflow-hidden z-10 border-y border-white/10 bg-[#0b3d91] px-4 py-20 text-white">
+        <div
+          className="absolute inset-0 pointer-events-none opacity-60 bg-repeat"
+          style={{ backgroundImage: `url(${footerGrid})`, backgroundSize: '720px' }}
+        />
+        <div className="relative mx-auto max-w-4xl text-center">
+          <h2 className="mb-4 text-3xl font-bold md:text-4xl">Contact Us</h2>
+          <p className="mb-12 text-lg text-gray-300">
+            Have questions about Start-It-Up Edition III? Reach out to our coordinators.
+          </p>
+          <div className="grid gap-6 sm:grid-cols-2">
+            <div className="rounded-2xl border border-white/15 bg-white/10 p-8 backdrop-blur-sm">
+              <h3 className="mb-5 text-2xl font-semibold">Nandana P</h3>
+              <a
+                href="tel:+917510744610"
+                className="inline-flex items-center justify-center gap-3 text-2xl font-semibold text-white transition hover:text-[#f0c75e]"
+              >
+                <Phone className="h-6 w-6 text-[#f0c75e]" />
+                7510744610
+              </a>
+            </div>
+            <div className="rounded-2xl border border-white/15 bg-white/10 p-8 backdrop-blur-sm">
+              <h3 className="mb-5 text-2xl font-semibold">Utsav Kumar Thakur</h3>
+              <a
+                href="tel:+918369721663"
+                className="inline-flex items-center justify-center gap-3 text-2xl font-semibold text-white transition hover:text-[#f0c75e]"
+              >
+                <Phone className="h-6 w-6 text-[#f0c75e]" />
+                8369721663
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Footer */}
-      <footer id='contact' className="relative overflow-hidden z-10 bg-[#213a61] px-4 py-8 text-gray-400">
+      <footer id="footer" className="relative overflow-hidden z-10 bg-[#213a61] px-4 py-8 text-gray-400">
         <div
           className="absolute inset-0 pointer-events-none opacity-60 bg-repeat"
           style={{ backgroundImage: `url(${footerGrid})`, backgroundSize: '720px' }}
@@ -112,27 +148,12 @@ function App() {
               <img src={rset_innovation} alt="RSET Innovation Logo" className="h-14 sm:h-16 object-contain" />
               <img src={rset} alt="Footer Logo" className="h-14 sm:h-16 object-contain" />
             </div>
-            {/* Contact details */}
-            <div className="flex flex-col items-center justify-center gap-6 border-t border-white/10 pt-6 sm:flex-row sm:gap-16">
-              <div className="text-center sm:text-left">
-                <p className="text-sm font-semibold text-white">Nandana P</p>
-                <a href="tel:+917510744610" className="text-sm text-[#f0c75e] hover:text-white">
-                  7510744610
-                </a>
-              </div>
-              <div className="text-center sm:text-left">
-                <p className="text-sm font-semibold text-white">Utsav Kumar Thakur</p>
-                <a href="tel:+918369721663" className="text-sm text-[#f0c75e] hover:text-white">
-                  8369721663
-                </a>
-              </div>
-            </div>
             <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
               <p className="text-sm cursor-pointer text-center">
                 © 2026 StartItUp. All rights reserved.
               </p>
               <div className="flex gap-6 mt-4">
-                <a className="hover:text-white cursor-pointer">Contact</a>
+                <a href="#contact" className="hover:text-white cursor-pointer">Contact</a>
                 <a className="hover:text-white cursor-pointer">Privacy</a>
                 <a className="hover:text-white cursor-pointer">Terms</a>
               </div>
