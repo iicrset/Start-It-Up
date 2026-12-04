@@ -107,7 +107,7 @@ function App() {
         <div className="relative container mx-auto max-w-6xl">
           <div className="flex flex-col gap-8">
             {/* Bottom row with centered images */}
-            <div className="flex flex-wrap items-center justify-center gap-8 sm:justify-evenly">
+            <div className="flex flex-wrap items-center justify-center gap-8 rounded-2xl bg-[#e8f0fb] px-8 py-5 shadow-lg shadow-black/20 sm:justify-evenly">
               <img src={iic} alt="IIC Logo" className="h-16 sm:h-20 object-contain" />
               <img src={rset_innovation} alt="RSET Innovation Logo" className="h-14 sm:h-16 object-contain" />
               <img src={rset} alt="Footer Logo" className="h-14 sm:h-16 object-contain" />
