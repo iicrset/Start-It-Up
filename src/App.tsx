@@ -67,6 +67,16 @@ function App() {
         </div>
       ))}
     </div>
+
+    {/* Demo Day */}
+    <div className="mx-auto mt-20 max-w-4xl rounded-2xl border-t border-white/20 pt-12">
+      <h3 className="mb-6 text-4xl md:text-6xl font-extrabold tracking-wide text-[#FFD700] drop-shadow-[0_3px_10px_rgba(255,215,0,0.4)]">
+        Demo Day
+      </h3>
+      <p className="text-xl md:text-3xl leading-relaxed text-white/95">
+        Showcase your startup to investors and industry leaders at the final demo day event.
+      </p>
+    </div>
   </div> 
 </section>  
 
