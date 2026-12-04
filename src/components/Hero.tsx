@@ -1,7 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import Particles from "./Particles.jsx";
 import { motion } from "framer-motion";
-import logo from "../Assets/THE KICK START.png";
+import logo from "../Assets/heading-white.png";
 
 export function Hero() {
   return (
@@ -9,7 +9,7 @@ export function Hero() {
       className="relative text-center overflow-hidden font-sans flex items-center justify-center"
       style={{
         background:
-          "radial-gradient(circle at 50% 30%, #b60a0a 0%, #7a0000 60%, #2a0000 100%)",
+          "radial-gradient(circle at 50% 30%, #1a5dc8 0%, #0b3d91 60%, #04142c 100%)",
         minHeight: "100vh",
       }}
     >
@@ -29,11 +29,11 @@ export function Hero() {
 
       {/* Decorative “tape” elements */}
       <div className="absolute inset-0 pointer-events-none z-[1]">
-        <div className="absolute -top-8 -left-40 w-[220%] h-10 bg-[#FFAD41] rotate-[-8deg] flex items-center justify-center text-[#b60a0a] font-extrabold text-sm uppercase tracking-[0.3em] shadow-lg whitespace-nowrap animate-marquee">
+        <div className="absolute -top-8 -left-40 w-[220%] h-10 bg-[#FFAD41] rotate-[-8deg] flex items-center justify-center text-[#0b3d91] font-extrabold text-sm uppercase tracking-[0.3em] shadow-lg whitespace-nowrap animate-marquee">
           {Array(30).fill("Start It Up • ").join("")}
         </div>
 
-        <div className="absolute bottom-12 -right-40 w-[220%] h-10 bg-[#FFAD41] rotate-[8deg] flex items-center justify-center text-[#b60a0a] font-extrabold text-sm uppercase tracking-[0.3em] shadow-lg whitespace-nowrap animate-marquee-reverse">
+        <div className="absolute bottom-12 -right-40 w-[220%] h-10 bg-[#FFAD41] rotate-[8deg] flex items-center justify-center text-[#0b3d91] font-extrabold text-sm uppercase tracking-[0.3em] shadow-lg whitespace-nowrap animate-marquee-reverse">
           {Array(30).fill("Start It Up • ").join("")}
         </div>
       </div>
@@ -56,7 +56,7 @@ export function Hero() {
         {/* Event Title Image */}
         <motion.img
           src={logo}
-          alt="Start It Up Edition II - The Kickstart"
+          alt="Start It Up Edition III"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2, duration: 0.8 }}
@@ -70,7 +70,7 @@ export function Hero() {
           transition={{ delay: 0.6, duration: 1 }}
           className="mx-auto mb-4 max-w-2xl text-[clamp(1rem,2vw,1.3rem)] text-white/90 font-light tracking-wide"
         >
-          A 6-Month Student Startup Acceleration Programme
+          A 3-Month Student Startup Acceleration Programme
         </motion.p>
 
         {/* Subline */}
@@ -96,7 +96,7 @@ export function Hero() {
             href="https://konfhub.com/start-it-up-edition-ii-the-kickstart"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center rounded-full bg-[#FFD95A] px-8 py-4 text-lg font-semibold text-[#b60a0a] transition-all duration-200 hover:bg-[#FFE47A] shadow-lg group"
+            className="inline-flex items-center rounded-full bg-[#FFD95A] px-8 py-4 text-lg font-semibold text-[#0b2e63] transition-all duration-200 hover:bg-[#FFE47A] shadow-lg group"
           >
             Apply Now
             <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />

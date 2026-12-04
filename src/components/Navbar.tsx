@@ -6,7 +6,7 @@ export function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <nav className="shadow-lg relative z-20 px-4 sm:px-6 bg-red-700">
+    <nav className="shadow-lg relative z-20 px-4 sm:px-6 bg-[#0b3d91]">
       <div className="mx-auto max-w-6xl">
         <div className="flex h-24 items-center justify-between">
           
@@ -55,7 +55,7 @@ export function Navbar() {
 
             <a
               href="#apply"
-              className="rounded-lg bg-yellow-300 px-4 py-2 font-semibold text-red-700 hover:bg-white hover:text-red-700 shadow-md transition-colors duration-300"
+              className="rounded-lg bg-yellow-300 px-4 py-2 font-semibold text-[#0b2e63] hover:bg-white hover:text-[#0b2e63] shadow-md transition-colors duration-300"
             >
               Apply Now
             </a>
@@ -73,7 +73,7 @@ export function Navbar() {
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <div className="md:hidden py-4 absolute top-20 left-0 right-0 bg-red-700 shadow-lg z-50">
+          <div className="md:hidden py-4 absolute top-20 left-0 right-0 bg-[#0b3d91] shadow-lg z-50">
             <div className="flex flex-col space-y-4 px-4">
 
               <a className="text-yellow-300 hover:text-white">Features</a>
@@ -92,7 +92,7 @@ export function Navbar() {
 
               <a
                 href="#apply"
-                className="rounded-lg bg-yellow-300 px-4 py-2 text-center font-semibold text-red-700 hover:bg-white hover:text-red-700 transition-colors duration-300"
+                className="rounded-lg bg-yellow-300 px-4 py-2 text-center font-semibold text-[#0b2e63] hover:bg-white hover:text-[#0b2e63] transition-colors duration-300"
               >
                 Apply Now
               </a>

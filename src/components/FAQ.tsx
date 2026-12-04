@@ -21,7 +21,7 @@ function FAQItem({ question, answer }: { question: string; answer: string }) {
         className="flex w-full items-center justify-between text-left focus:outline-none"
         onClick={() => setIsOpen(!isOpen)}
       >
-        <h3 className="text-lg font-semibold text-gray-900 hover:text-[#b60a0a] transition-colors duration-300">
+        <h3 className="text-lg font-semibold text-gray-900 hover:text-[#0b3d91] transition-colors duration-300">
           {question}
         </h3>
 
@@ -78,7 +78,7 @@ export function FAQ() {
       <div className="mx-auto max-w-3xl relative z-10">
         {/* Title (simplified solid color instead of gradient) */}
         <motion.h2
-          className="mb-12 text-center text-3xl md:text-4xl font-extrabold text-[#b60a0a] drop-shadow-sm"
+          className="mb-12 text-center text-3xl md:text-4xl font-extrabold text-[#0b3d91] drop-shadow-sm"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.2 }}
@@ -124,7 +124,7 @@ export function FAQ() {
           bounce: 0.3,
         }}
         viewport={{ once: true }}
-        className="mt-12 w-full rounded-full bg-[#FFD95A] py-3 font-semibold text-[#b60a0a] shadow-md hover:bg-[#FFE47A] active:scale-[0.99] active:shadow-sm transition-all duration-300"
+        className="mt-12 w-full rounded-full bg-[#FFD95A] py-3 font-semibold text-[#0b3d91] shadow-md hover:bg-[#FFE47A] active:scale-[0.99] active:shadow-sm transition-all duration-300"
       >
         <motion.span
           key={showAll ? "less" : "more"}

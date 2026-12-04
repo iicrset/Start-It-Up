@@ -1,24 +1,24 @@
-import investor from '../Assets/Investor.jpeg';
-import community_partner from '../Assets/Community.jpeg';
+import priminent from '../Assets/priminent_partner.jpg';
+import findastartup from '../Assets/findastartup_partner.jpg';
 
 export const sponsors = {
     associate: [
         {
-            name: 'Investor Network Partner',
-            image: investor,
-            alt: 'Investor Network Partner Logo',
-            height: 'h-24',
-            link: 'https://malabarangels.org/'
+            name: 'Priminent',
+            image: priminent,
+            alt: 'Priminent Logo',
+            height: 'h-16',
+            link: 'https://priminent.com/'
         }
     ],
 
     community: [
         {
-            name: 'Community Partner',
-            image: community_partner,
-            alt: 'Community Partner Logo',
+            name: 'FindAStartup',
+            image: findastartup,
+            alt: 'FindAStartup Logo',
             height: 'h-24',
-            link: 'https://kerala.tie.org/'
+            link: 'https://www.linkedin.com/company/findastartup'
         }
     ]
 };

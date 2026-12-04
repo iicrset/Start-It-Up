@@ -11,7 +11,7 @@ export function Features() {
 
           {/* Expert Mentorship */}
           <div className="rounded-xl bg-white p-6 shadow-lg hover:-translate-y-2 hover:shadow-xl transition-all duration-300 border border-[#f7eab9]">
-            <Users className="mb-4 h-10 w-10 text-[#b60a0a]" />
+            <Users className="mb-4 h-10 w-10 text-[#0b3d91]" />
             <h3 className="mb-2 text-xl font-semibold text-gray-900">
               Expert Mentorship
             </h3>
@@ -22,7 +22,7 @@ export function Features() {
 
           {/* Investor Connect */}
           <div className="rounded-xl bg-white p-6 shadow-lg hover:-translate-y-2 hover:shadow-xl transition-all duration-300 border border-[#f7eab9]">
-            <Briefcase className="mb-4 h-10 w-10 text-[#b60a0a]" />
+            <Briefcase className="mb-4 h-10 w-10 text-[#0b3d91]" />
             <h3 className="mb-2 text-xl font-semibold text-gray-900">Investor Connect</h3>
             <p className="text-gray-600">
               Connect with leading investors and funding networks.
@@ -31,7 +31,7 @@ export function Features() {
 
           {/* Scale Your MVP */}
           <div className="rounded-xl bg-white p-6 shadow-lg hover:-translate-y-2 hover:shadow-xl transition-all duration-300 border border-[#f7eab9]">
-            <Rocket className="mb-4 h-10 w-10 text-[#b60a0a]" />
+            <Rocket className="mb-4 h-10 w-10 text-[#0b3d91]" />
             <h3 className="mb-2 text-xl font-semibold text-gray-900">Scale Your MVP</h3>
             <p className="text-gray-600">
               Refine your prototype, validate your business model, and prepare for your startup’s next growth phase.

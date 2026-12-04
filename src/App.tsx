@@ -9,6 +9,7 @@ import iic from './Assets/iic.png';
 import rset_innovation from './Assets/rset_innovation.png';
 import rset from './Assets/rset.png';
 import gridPattern from './Assets/Wavy_Grid.png'; 
+import footerGrid from './Assets/footer_grid.png';
 import { Sponsers } from './components/Sponsers.jsx';
 
 function App() {
@@ -27,7 +28,7 @@ function App() {
       {/* Timeline Section */}
    {/* Timeline Section */}
 {/* Program Timeline Section */}
-<section className="relative overflow-hidden px-4 py-24 bg-gradient-to-b from-[#7A0000] via-[#8B0000] to-[#B30000] text-white">
+<section className="relative overflow-hidden px-4 py-24 bg-gradient-to-b from-[#041e42] via-[#0b3d91] to-[#1552b8] text-white">
   {/* Subtle texture or overlay glow */}
   <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.05),transparent_70%)] pointer-events-none"></div>
 
@@ -42,40 +43,25 @@ function App() {
       {[
         {
           phase: "Phase 1",
-          title: "Idea Validation & Shortlisting",
-          desc: "Teams identify problems, brainstorm innovative solutions, and validate ideas through mentor guidance.",
+          title: "BUILD",
+          desc: "Finding a big problem, customer discovery, product basics, team and idea refinement.",
         },
         {
           phase: "Phase 2",
-          title: "MVP Development",
-          desc: "Build and refine your minimum viable product with technical and business support sessions.",
+          title: "VALIDATE",
+          desc: "User testing, MVP development, business model, marketing and early traction.",
         },
         {
           phase: "Phase 3",
-          title: "Product Validation",
-          desc: "Test your MVP with early users and receive mentor feedback to improve product-market fit.",
-        },
-        {
-          phase: "Phase 4",
-          title: "Business Model & Strategy",
-          desc: "Develop a sustainable business model and refine your strategy for market entry.",
-        },
-        {
-          phase: "Phase 5",
-          title: "Pitch Preparation",
-          desc: "Craft a compelling pitch deck and presentation with mentorship from industry experts.",
-        },
-        {
-          phase: "Phase 6",
-          title: "Demo Day",
-          desc: "Showcase your startup to investors and industry leaders at the final demo day event.",
+          title: "SCALE",
+          desc: "Go-to-market, fundraising, investor readiness, pitch coaching.",
         },
       ].map((item, index) => (
         <div
           key={index}
           className="rounded-2xl bg-white/95 backdrop-blur-md p-8 shadow-[0_8px_40px_rgba(0,0,0,0.25)] border border-white/20 transform transition-all hover:-translate-y-2 hover:shadow-[0_12px_50px_rgba(255,255,255,0.15)]"
         >
-          <h3 className="mb-3 text-2xl font-bold text-[#8B0000]">{item.phase}</h3>
+          <h3 className="mb-3 text-2xl font-bold text-[#0b3d91]">{item.phase}</h3>
           <h4 className="mb-3 text-xl font-semibold text-gray-900">{item.title}</h4>
           <p className="text-gray-700 leading-relaxed">{item.desc}</p>
         </div>
@@ -89,8 +75,12 @@ function App() {
       <FAQ />
 
       {/* CTA Section */}
-      <section className="relative z-10 bg-gray-900 px-4 py-20 text-white" id="apply">
-        <div className="mx-auto max-w-3xl text-center">
+      <section className="relative overflow-hidden z-10 bg-[#213a61] px-4 py-20 text-white" id="apply">
+        <div
+          className="absolute inset-0 pointer-events-none opacity-60 bg-repeat"
+          style={{ backgroundImage: `url(${footerGrid})`, backgroundSize: '720px' }}
+        />
+        <div className="relative mx-auto max-w-3xl text-center">
           <h2 className="mb-6 text-3xl font-bold md:text-4xl">
             Ready to Start Your Journey?
           </h2>
@@ -109,8 +99,12 @@ function App() {
       </section>
 
       {/* Footer */}
-      <footer id='contact' className="relative z-10 bg-gray-900 px-4 py-8 text-gray-400">
-        <div className="container mx-auto max-w-6xl">
+      <footer id='contact' className="relative overflow-hidden z-10 bg-[#213a61] px-4 py-8 text-gray-400">
+        <div
+          className="absolute inset-0 pointer-events-none opacity-60 bg-repeat"
+          style={{ backgroundImage: `url(${footerGrid})`, backgroundSize: '720px' }}
+        />
+        <div className="relative container mx-auto max-w-6xl">
           <div className="flex flex-col gap-8">
             {/* Bottom row with centered images */}
             <div className="flex flex-wrap items-center justify-center gap-8 sm:justify-evenly">
@@ -120,7 +114,7 @@ function App() {
             </div>
             <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
               <p className="text-sm cursor-pointer text-center">
-                © 2025 StartItUp. All rights reserved.
+                © 2026 StartItUp. All rights reserved.
               </p>
               <div className="flex gap-6 mt-4">
                 <a className="hover:text-white cursor-pointer">Contact</a>

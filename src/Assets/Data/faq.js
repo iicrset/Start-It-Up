@@ -48,7 +48,7 @@ export const faqs = [
 
         question: "How much does it cost to join?",
 
-        answer: "The program is free. We take no equity."
+        answer: "Participation requires a registration fee of ₹100 per person. We take no equity."
 
     },
 

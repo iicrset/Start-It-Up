@@ -14,7 +14,7 @@ export function Sponsers() {
   return (
     <motion.section
       className="relative overflow-hidden px-4 py-24 
-      bg-gradient-to-b from-[#7A0000] via-[#8B0000] to-[#B30000] text-white"
+      bg-gradient-to-b from-[#041e42] via-[#0b3d91] to-[#1552b8] text-white"
       initial={{ opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6, ease: "easeOut" }}

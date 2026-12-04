@@ -1,14 +1,14 @@
 export const faqs = [
   {
-    question: "What is Start-It-Up: Edition II – The Kickstart?",
+    question: "What is Start-It-Up: Edition III?",
     answer:
-      "Start-It-Up: Edition II – The Kickstart is a six-month pre-incubation accelerator hosted by IIC RSET in collaboration with Rajagiri ORBIIT and RSET IEDC. It helps students take their startup ideas from concept to prototype and pitch, through hands-on mentorship, workshops, and networking opportunities.",
+      "Start-It-Up: Edition III is a three-month pre-incubation accelerator hosted by IIC RSET in collaboration with Rajagiri ORBIIT and RSET IEDC. It helps students take their startup ideas from concept to prototype and pitch, through hands-on mentorship, workshops, and networking opportunities.",
   },
 
   {
     question: "How often are the mentoring sessions?",
     answer:
-      "Mentoring sessions will happen regularly throughout the six-month period and can be attended both online and offline.",
+      "Mentoring sessions will happen regularly throughout the three-month period and can be attended both online and offline.",
   },
 
   {
@@ -26,19 +26,19 @@ export const faqs = [
   {
     question: "How is Start-It-Up different from other startup programs?",
     answer:
-      "Start-It-Up is not just a bootcamp it’s a structured six-month journey designed to take you from idea to investor readiness. It focuses on execution, continuous mentorship, and real-world exposure through Demo Days and the Startup Festival.",
+      "Start-It-Up is not just a bootcamp it’s a structured three-month journey designed to take you from idea to investor readiness. It focuses on execution, continuous mentorship, and real-world exposure through Demo Days and the Startup Festival.",
   },
 
   {
     question: "How much does it cost to join?",
     answer:
-      "Participation in Start-It-Up: Edition II requires a registration fee of just ₹10 per startup. With ₹10, you and your team can kickstart your entrepreneurial journey!",
+      "Participation in Start-It-Up: Edition III requires a registration fee of just ₹100 per person. With ₹100, you can kickstart your entrepreneurial journey!",
   },
 
   {
     question: "How long is the program?",
     answer:
-      "Start-It-Up runs for six months across six phases, covering idea validation, MVP development, business modeling, market readiness, fundraising preparation, and investor pitching.",
+      "Start-It-Up runs for three months across three phases — Build, Validate, and Scale — covering problem discovery, customer discovery, MVP development, go-to-market, fundraising, and pitch coaching.",
   },
 
   {
