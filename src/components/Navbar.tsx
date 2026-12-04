@@ -53,13 +53,6 @@ export function Navbar() {
               Profile Book
             </a>
 
-            <a
-              href="#apply"
-              className="rounded-lg bg-yellow-300 px-4 py-2 font-semibold text-[#0b2e63] hover:bg-white hover:text-[#0b2e63] shadow-md transition-colors duration-300"
-            >
-              Apply Now
-            </a>
-
           </div>
 
           {/* Mobile Menu Button */}
@@ -88,13 +81,6 @@ export function Navbar() {
                 className="text-yellow-300 hover:text-white"
               >
                 Profile Book
-              </a>
-
-              <a
-                href="#apply"
-                className="rounded-lg bg-yellow-300 px-4 py-2 text-center font-semibold text-[#0b2e63] hover:bg-white hover:text-[#0b2e63] transition-colors duration-300"
-              >
-                Apply Now
               </a>
 
             </div>

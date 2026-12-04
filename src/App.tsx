@@ -1,4 +1,4 @@
-import { ArrowRight, Phone } from 'lucide-react';
+import { Phone } from 'lucide-react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero.tsx';
 import { About } from './components/About.tsx';
@@ -8,6 +8,7 @@ import { FAQ } from './components/FAQ.tsx';
 import iic from './Assets/iic.png';
 import rset_innovation from './Assets/rset_innovation.png';
 import rset from './Assets/rset.png';
+import orbiit from './Assets/ORBIIT (2).png';
 import gridPattern from './Assets/Wavy_Grid.png'; 
 import footerGrid from './Assets/footer_grid.png';
 import { Sponsers } from './components/Sponsers.jsx';
@@ -84,30 +85,6 @@ function App() {
       <Sponsers />
       <FAQ />
 
-      {/* CTA Section */}
-      <section className="relative overflow-hidden z-10 bg-[#213a61] px-4 py-20 text-white" id="apply">
-        <div
-          className="absolute inset-0 pointer-events-none opacity-60 bg-repeat"
-          style={{ backgroundImage: `url(${footerGrid})`, backgroundSize: '720px' }}
-        />
-        <div className="relative mx-auto max-w-3xl text-center">
-          <h2 className="mb-6 text-3xl font-bold md:text-4xl">
-            Ready to Start Your Journey?
-          </h2>
-          <p className="mb-8 text-lg text-gray-300">
-            Join our next cohort and transform your idea into a successful startup
-          </p>
-          <a
-            href="https://konfhub.com/start-it-up-edition-ii-the-kickstart"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center rounded-lg bg-primary px-8 py-4 text-lg font-semibold text-white transition hover:bg-primary/90"
-          >
-            Apply Now <ArrowRight className="ml-2 h-5 w-5" />
-          </a>
-        </div>
-      </section>
-
       {/* Contact Section */}
       <section id="contact" className="relative overflow-hidden z-10 border-y border-white/10 bg-[#0b3d91] px-4 py-20 text-white">
         <div
@@ -157,6 +134,7 @@ function App() {
               <img src={iic} alt="IIC Logo" className="h-16 sm:h-20 object-contain" />
               <img src={rset_innovation} alt="RSET Innovation Logo" className="h-14 sm:h-16 object-contain" />
               <img src={rset} alt="Footer Logo" className="h-14 sm:h-16 object-contain" />
+              <img src={orbiit} alt="Rajagiri ORBIIT Logo" className="h-10 sm:h-12 object-contain" />
             </div>
             <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
               <p className="text-sm cursor-pointer text-center">
